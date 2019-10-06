@@ -16,7 +16,7 @@
 - [ ] Auto save for unfinished articles.
 - [ ] Message board.
 
-## Complete list
+## Completed list
 - [x] Post article.
 - [x] Notice board.
 - [x] Leave a message.
