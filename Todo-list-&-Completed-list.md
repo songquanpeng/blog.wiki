@@ -15,6 +15,9 @@
 - [ ] "Like" feature. 
 - [ ] Auto save for unfinished articles.
 - [ ] Message board.
+- [ ] Search bar.
+- [ ] Pinned article.
+- [ ] Save as drift.
 
 ## Completed list
 - [x] Post article.
