@@ -1,7 +1,6 @@
 ## TODO list
 - [ ] Configure the site directly in the website's backstage (owner, website name, background image, icon, language).
 - [ ] Sitemap.
-- [ ] Archive page.
 - [ ] Word cloud.
 - [ ] Comment.
 - [ ] Export articles.
@@ -18,6 +17,7 @@
 - [ ] Search bar.
 - [ ] Pinned article.
 - [ ] Save as drift.
+- [ ] Word counter.
 
 ## Completed list
 - [x] Post article.
@@ -30,3 +30,4 @@
 - [x] Edit article.
 - [x] Manage users (add and delete).
 - [x] Extract title, tags and description automatically.
+- [x] Archive page.
