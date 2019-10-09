@@ -2,7 +2,7 @@
 - [ ] Configure the site directly in the website's backstage (owner, website name, background image, icon, language).
 - [ ] Sitemap.
 - [ ] Word cloud.
-- [ ] Comment.
+- [ ] Comment system; every comment must be review before publishing.
 - [ ] Export articles.
 - [ ] Freeze & unfreeze articles.
 - [ ] Freeze & unfreeze users.
@@ -18,6 +18,8 @@
 - [ ] Pinned article.
 - [ ] Save as drift.
 - [ ] Word counter.
+- [ ] Add weight for every articles and automatically update weights at intervals; articles are sorted by weights at the index page.
+- [ ] Automatically add copyright notices and article links。
 
 ## Completed list
 - [x] Post article.
