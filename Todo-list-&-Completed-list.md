@@ -1,6 +1,5 @@
 ## TODO list
 - [ ] Configure the site directly in the website's backstage (owner, website name, background image, icon, language).
-- [ ] Sitemap.
 - [ ] Word cloud.
 - [ ] Comment system; every comment must be review before publishing.
 - [ ] Export articles.
@@ -34,3 +33,4 @@
 - [x] Search bar.
 - [x] Automatically add copyright notices and article links.
 - [x] Statistics of PV done.
+- [x] Sitemap.
