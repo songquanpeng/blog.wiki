@@ -16,7 +16,6 @@
 - [ ] Pinned article.
 - [ ] Save as drift.
 - [ ] Word counter.
-- [ ] Automatically add copyright notices and article links。
 
 ## Completed list
 - [x] Post article.
@@ -33,3 +32,4 @@
 - [x] Show article view number.
 - [x] Add weight for every articles and automatically update weights at intervals; articles are sorted by weights at the index page.
 - [x] Search bar.
+- [x] Automatically add copyright notices and article links。
