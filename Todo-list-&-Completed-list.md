@@ -10,7 +10,6 @@
 - [ ] Promotion article.
 - [ ] Gallery.
 - [ ] Pull down to refresh.
-- [ ] Show article view number.
 - [ ] "Like" feature. 
 - [ ] Auto save for unfinished articles.
 - [ ] Message board.
@@ -18,7 +17,6 @@
 - [ ] Pinned article.
 - [ ] Save as drift.
 - [ ] Word counter.
-- [ ] Add weight for every articles and automatically update weights at intervals; articles are sorted by weights at the index page.
 - [ ] Automatically add copyright notices and article links。
 
 ## Completed list
@@ -33,3 +31,5 @@
 - [x] Manage users (add and delete).
 - [x] Extract title, tags and description automatically.
 - [x] Archive page.
+- [x] Show article view number.
+- [x] Add weight for every articles and automatically update weights at intervals; articles are sorted by weights at the index page.
