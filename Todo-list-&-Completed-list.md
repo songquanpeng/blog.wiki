@@ -2,7 +2,6 @@
 - [ ] Configure the site directly in the website's backstage (owner, website name, background image, icon, language).
 - [ ] Word cloud.
 - [ ] Comment system; every comment must be review before publishing.
-- [ ] Export articles.
 - [ ] Freeze & unfreeze articles.
 - [ ] Freeze & unfreeze users.
 - [ ] More detailed documents.
@@ -34,3 +33,4 @@
 - [x] Automatically add copyright notices and article links.
 - [x] Statistics of PV done.
 - [x] Sitemap.
+- [x] Export articles.
