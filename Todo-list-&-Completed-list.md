@@ -1,7 +1,5 @@
 ## TODO list
-- [ ] Configure the site directly in the website's backstage (owner, website name, background image, icon, language).
 - [ ] Word cloud.
-- [ ] Comment system; every comment must be review before publishing.
 - [ ] Freeze & unfreeze articles.
 - [ ] Freeze & unfreeze users.
 - [ ] More detailed documents.
@@ -34,3 +32,5 @@
 - [x] Statistics of PV done.
 - [x] Sitemap.
 - [x] Export articles.
+- [x] Configuration.
+- [x] Comment system; every comment must be review before publishing.
