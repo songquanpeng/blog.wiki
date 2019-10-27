@@ -1,5 +1,7 @@
 ## TODO list
 - [ ] Word cloud.
+- [ ] Tag cloud.
+- [ ] Article index.
 - [ ] Freeze & unfreeze articles.
 - [ ] Freeze & unfreeze users.
 - [ ] More detailed documents.
