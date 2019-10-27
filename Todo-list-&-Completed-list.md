@@ -8,7 +8,6 @@
 - [ ] Pull down to refresh.
 - [ ] "Like" feature. 
 - [ ] Auto save for unfinished articles.
-- [ ] Message board.
 - [ ] Pinned article.
 - [ ] Save as drift.
 - [ ] Word counter.
