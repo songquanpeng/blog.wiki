@@ -1,4 +1,5 @@
 ## TODO list
+- [ ] Save editing article to local storage.
 - [ ] Word cloud.
 - [ ] Tag cloud.
 - [ ] Article index.
@@ -35,3 +36,4 @@
 - [x] Export articles.
 - [x] Configuration.
 - [x] Comment system; every comment must be review before publishing.
+- [x] Use sm.ms to upload images.
